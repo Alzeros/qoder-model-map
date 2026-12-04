@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "verifiedThrough": "2026-12-04",
+  "sources": {
+    "qoder": {
+      "displayName": "Qoder",
+      "prefixes": ["qoder-cn/", "qoder/"],
+      "codes": {
+        "dmodel": [
+          { "from": "2026-08-13", "model": "DeepSeek-V4-Pro", "vendor": "deepseek" }
+        ],
+        "dfmodel": [
+          { "from": "2026-07-31", "model": "DeepSeek-Flash", "vendor": "deepseek" }
+        ],
+        "qmodel_latest": [
+          { "from": "2026-06-23", "model": "Qwen3.7-Max", "vendor": "qwen" },
+          { "from": "2026-08-03", "model": "Qwen3.8-Max", "vendor": "qwen" },
+          { "from": "2026-11-11", "model": "Qwen4-Max", "vendor": "qwen" }
+        ],
+        "qmodel_38max": [
+          { "from": "2026-08-03", "model": "Qwen3.8-Max", "vendor": "qwen" }
+        ],
+        "qfmodel": [
+          { "from": "2026-08-26", "model": "Qwen3.8-Flash", "vendor": "qwen" }
+        ],
+        "kmodel_latest": [
+          { "from": "2026-07-16", "model": "Kimi-K3", "vendor": "moonshot" },
+          { "from": "2026-10-23", "model": "Kimi-K3.1-Pro", "vendor": "moonshot" }
+        ],
+        "kmodel": [
+          { "from": "2026-02-09", "model": "Kimi-K2.5", "vendor": "moonshot" },
+          { "from": "2026-06-16", "model": "Kimi-K2.7-Code", "vendor": "moonshot" },
+          { "from": "2026-09-11", "model": "Kimi-K2.8-Preview", "vendor": "moonshot" }
+        ],
+        "gmodel_latest": [
+          { "from": "2026-08-14", "model": "GLM-5.3", "vendor": "zai" },
+          { "from": "2026-11-23", "model": "GLM-5.4", "vendor": "zai" }
+        ],
+        "gmodel": [
+          { "from": "2026-02-12", "model": "GLM-5", "vendor": "zai" },
+          { "from": "2026-06-23", "model": "GLM-5.2", "vendor": "zai" },
+          { "from": "2026-08-14", "model": "GLM-5.3", "vendor": "zai" }
+        ],
+        "gfmodel": [
+          { "from": "2026-08-26", "model": "GLM-5.3-Flash", "vendor": "zai" }
+        ],
+        "mmodel_latest": [
+          { "from": "2026-06-01", "model": "MiniMax-M3", "vendor": "minimax" },
+          { "from": "2026-10-20", "model": "MiniMax-M3.1-Flash", "vendor": "minimax" },
+          { "from": "2026-12-03", "model": "MiniMax-M4", "vendor": "minimax" }
+        ],
+        "mmodel": [
+          { "from": "2026-02-12", "model": "MiniMax-M2.5", "vendor": "minimax" },
+          { "from": "2026-03-18", "model": "MiniMax-M2.7", "vendor": "minimax" },
+          { "from": "2026-06-01", "model": "MiniMax-M3", "vendor": "minimax" },
+          { "from": "2026-10-20", "model": "MiniMax-M3.1-Flash", "vendor": "minimax" }
+        ],
+        "jmodel": [
+          { "from": "2026-12-01", "model": "Step-5", "vendor": "stepfun" }
+        ]
+      }
+    }
+  }
+}
