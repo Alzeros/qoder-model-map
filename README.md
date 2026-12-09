@@ -14,7 +14,7 @@ Qoder 上报的模型名是不透明代号（如 `qoder-cn/mmodel_latest`），�
 ```json
 {
   "schema": 1,
-  "verifiedThrough": "2026-12-04",
+  "verifiedThrough": "2026-12-09",
   "sources": {
     "qoder": {
       "displayName": "Qoder",
@@ -23,7 +23,7 @@ Qoder 上报的模型名是不透明代号（如 `qoder-cn/mmodel_latest`），�
         "mmodel_latest": [
           { "from": "2026-06-01", "model": "MiniMax-M3", "vendor": "minimax" },
           { "from": "2026-10-20", "model": "MiniMax-M3.1-Flash", "vendor": "minimax" },
-          { "from": "2026-12-03", "model": "MiniMax-M4", "vendor": "minimax" }
+          { "from": "2026-12-04", "model": "MiniMax-M4", "vendor": "minimax" }
         ]
       }
     }
@@ -41,7 +41,7 @@ Qoder 上报的模型名是不透明代号（如 `qoder-cn/mmodel_latest`），�
 | `model` | 实际模型的显示名 |
 | `vendor` | Token Monitor 内部厂商 ID：`deepseek` / `qwen` / `moonshot` / `zai` / `minimax` / `stepfun` 等 |
 
-## 当前时间线依据（截至 2026-12-04）
+## 当前时间线依据（截至 2026-12-09）
 
 | 代号 | 历史时间段 | 依据说明 |
 |---|---|---|
@@ -55,7 +55,7 @@ Qoder 上报的模型名是不透明代号（如 `qoder-cn/mmodel_latest`），�
 | `gmodel_latest` | `2026-08-14` GLM-5.3 → `2026-11-23` GLM-5.4 | 8/14 GLM-5.3 发布；11/23 GLM-5.4 首发（12/2 全面开放 API） |
 | `gmodel` | `2026-02-12` GLM-5 → `2026-06-23` GLM-5.2 → `2026-08-14` GLM-5.3 | 2/12、6/23 来自 Qoder 日志；8/14 GLM-5.3 发布，10/20 下线 GLM-5.2 |
 | `gfmodel` | `2026-08-26` → GLM-5.3-Flash | 8/26 发布；Qoder 9/21 公告确认已在线 |
-| `mmodel_latest` | `2026-06-01` MiniMax-M3 → `2026-10-20` MiniMax-M3.1-Flash → `2026-12-03` MiniMax-M4 | 6/1 M3 发布；10/20 Qoder 公告升级 M3.1-Flash；12/3 M4 正式发布 |
+| `mmodel_latest` | `2026-06-01` MiniMax-M3 → `2026-10-20` MiniMax-M3.1-Flash → `2026-12-04` MiniMax-M4 | 6/1 M3 发布；10/20 Qoder 公告升级 M3.1-Flash；12/4 Qoder 全系上线 M4 |
 | `mmodel` | `2026-02-12` MiniMax-M2.5 → `2026-03-18` MiniMax-M2.7 → `2026-06-01` MiniMax-M3 → `2026-10-20` MiniMax-M3.1-Flash | 2/12 Qoder 日志；3/18 M2.7、6/1 M3 发布；10/20 Qoder 下线旧版并升级 M3.1-Flash |
 | `jmodel` | `2026-12-01` → Step-5 | Qoder 12/1 公告正式上线 Step-5（此前 11/24–11/30 为匿测 HungerG） |
 
@@ -69,7 +69,7 @@ Qoder 切换某个代号的指向时，**在该代号数组末尾追加一段**�
 "mmodel_latest": [
   { "from": "2026-06-01", "model": "MiniMax-M3",         "vendor": "minimax" },
   { "from": "2026-10-20", "model": "MiniMax-M3.1-Flash", "vendor": "minimax" },
-  { "from": "2026-12-03", "model": "MiniMax-M4",         "vendor": "minimax" },
+  { "from": "2026-12-04", "model": "MiniMax-M4",         "vendor": "minimax" },
   { "from": "2027-01-15", "model": "MiniMax-M4.1",       "vendor": "minimax" }
 ]
 ```

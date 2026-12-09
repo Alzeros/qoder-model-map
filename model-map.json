@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "verifiedThrough": "2026-12-04",
+  "verifiedThrough": "2026-12-09",
   "sources": {
     "qoder": {
       "displayName": "Qoder",
@@ -47,7 +47,7 @@
         "mmodel_latest": [
           { "from": "2026-06-01", "model": "MiniMax-M3", "vendor": "minimax" },
           { "from": "2026-10-20", "model": "MiniMax-M3.1-Flash", "vendor": "minimax" },
-          { "from": "2026-12-03", "model": "MiniMax-M4", "vendor": "minimax" }
+          { "from": "2026-12-04", "model": "MiniMax-M4", "vendor": "minimax" }
         ],
         "mmodel": [
           { "from": "2026-02-12", "model": "MiniMax-M2.5", "vendor": "minimax" },
